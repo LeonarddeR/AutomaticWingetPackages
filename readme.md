@@ -19,6 +19,11 @@ Update checking takes place by polling the REAPER update endpoint, passing the v
 
 Update checking takes place by querying the latest stable GitHub release, comparing its tag against the version currently in the winget repository. The x64 and arm64 installers are submitted.
 
+### YesLogic.Prince
+[Prince](https://www.princexml.com/) converts HTML, XML and Markdown documents to PDF using CSS.
+
+Update checking takes place by reading the current version from the Prince download page, comparing it against the version currently in the winget repository. The x64 and arm64 MSI installers are submitted.
+
 ## Contributing
 Feel free to fork this repository for yourself.
 Note that the publishing process relies on a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).
